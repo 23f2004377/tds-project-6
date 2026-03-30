@@ -1,0 +1,6 @@
+{
+  "prompt": "Ultra-realistic documentary photograph of an industrial piping system inside a large factory, with multiple parallel metal pipes running in clean, organized lines. At a central junction, a visible leak is occurring: fluid from one pipe is dripping directly into an adjacent parallel pipe below, clearly showing unintended mixing between two otherwise separate systems. The two pipes are clearly distinct and separate, emphasizing that they are meant to remain independent. The leak forms a thin stream crossing from one pipe into another pipe, not onto the ground. The rest of the piping system appears clean, structured, and well-maintained, highlighting that the flaw is accidental and localized. Natural industrial lighting, realistic metal textures, visible droplets and reflections, sharp focus, authentic factory environment. No diagrams, no graphs, no text, no labels, no markings on pipes, no mathematical notation, no floating elements, no abstract visuals, no surreal effects. Everything must exist as a physically plausible real-world scene.",
+  "model": "Gemini Imagen",
+  "concept": "data leakage",
+  "metaphor": "Fluid leaks from one pipe into another separate pipe, causing unintended mixing between systems, just like information leaking between training and test data in machine learning."
+}
